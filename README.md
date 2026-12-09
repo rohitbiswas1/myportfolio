@@ -20,7 +20,7 @@ The site uses HTML, CSS, and vanilla JavaScript. No install or build is required
     cd myportfolio
     python3 -m http.server 8000
 
-Open http://localhost:8000. Embedded project previews load from their own hosts.
+Open http://localhost:8000. Project previews load from their own hosts only when a visitor opens one.
 
 ## Contact
 
